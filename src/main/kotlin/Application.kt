@@ -8,6 +8,6 @@ fun main(args: Array<String>) {
 
 fun Application.module() {
     configureSerialization()
-    configureDatabases()
-    configureRouting()
+    val bookService = configureDatabases()
+    configureRouting(bookService)
 }
